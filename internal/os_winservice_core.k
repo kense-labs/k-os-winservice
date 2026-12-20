@@ -1,4 +1,4 @@
-namespace core;
+namespace os_winservice_core;
 
 import std;
 

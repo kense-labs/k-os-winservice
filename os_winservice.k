@@ -1,7 +1,7 @@
 namespace os_winservice;
 
 import std;
-import .internal.core;
+import .internal.os_winservice_core;
 
 struct WinServiceInfo {
     ok:        bool = false,
@@ -27,5 +27,5 @@ fn query_service(is_windows: bool, has_access: bool, scm_state: i64) -> WinServi
     if scm_state < 1 || scm_state > 7 {
         return WinServiceInfo { ok: false, rc: 3, .. };
     }
-    return WinServiceInfo { ok: true, rc: 0, scm_state: scm_state, running: core::is_running(scm_state) };
+    return WinServiceInfo { ok: true, rc: 0, scm_state: scm_state, running: os_winservice_core::is_running(scm_state) };
 }
