@@ -1,0 +1,8 @@
+{
+  "scope": "Windows SCM 服务管理器适配器，在非 Windows 宿主报告不可用，校验 SCM 1..7 状态码与退出码。",
+  "domain": "Windows 平台标志、权限、SCM 状态码 0..8 共 36 组服务查询。",
+  "mutant": [
+    "    if scm_state < 1 || scm_state > 7 {",
+    "    if scm_state < 1 || scm_state > 8 {"
+  ]
+}
